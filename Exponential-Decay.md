@@ -10,3 +10,7 @@ where
 - $t_\frac{1}{2} =$ the half life
 - $\tau =$ the mean lifetime
 - $\lambda =$ the decay constant
+
+📝Note:
+
+$$t_\frac{1}{2} = \tau \ln{2}=\frac{\ln{2}}{\lambda}$$
