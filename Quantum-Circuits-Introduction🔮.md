@@ -38,10 +38,11 @@ $$\ket{0}=\frac{1}{\sqrt{2}}\big( \ket{i} + \ket{-i}\big)$$
 
 $$\ket{1}=\frac{-i}{\sqrt{2}}\big( \ket{i} - \ket{-i}\big)$$
 
-# One-Qubit Quantum Gates
+# 🔮 One-Qubit Quantum Gates
 📝 Notes
-- Quantum gates preserve unity
 - Any classically reversible gate is a valid quantum gate
+- Matrices corresponding to a quantum gate are Hermitian
+  - Quantum gates preserve unity
 
 ## Identity Gate
 
