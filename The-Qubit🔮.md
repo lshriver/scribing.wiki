@@ -31,6 +31,9 @@ $$\ket{0}=\frac{1}{\sqrt{2}}\big( \ket{i} + \ket{-i}\big)$$
 $$\ket{1}=\frac{-i}{\sqrt{2}}\big( \ket{i} - \ket{-i}\big)$$
 
 # One-Qubit Quantum Gates
+📝 Notes
+- Quantum gates preserve unity
+- Any classically reversible gate is a valid quantum gate
 
 ## Identity Gate
 
@@ -38,7 +41,26 @@ $$I\ket{0}=\ket{0}$$
 
 $$I\ket{1}=\ket{1}$$
 
----
+## Pauli X Gate (or, the NOT Gate)
+🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $x$-axis
 
-# Quantum Circuit Tools 🧰 
-- [https://algassert.com/quirk](https://algassert.com/quirk)
+$$X\ket{0}=\ket{1}$$
+
+$$X\ket{1}=\ket{0}$$
+
+## Pauli Y gate
+🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $y$-axis
+📝 This is not a classical gate because of the imaginary weights
+
+$$Y\ket{0}=i\ket{1}$$
+
+$$Y\ket{1}=-i \ket{0}$$
+
+## Pauli Z gate 
+
+🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $z$-axis
+
+
+$$Z\ket{0}=\ket{0}$$
+
+$$Z\ket{1}=-\ket{1}$$
