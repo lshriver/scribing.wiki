@@ -1,3 +1,11 @@
+# Quantum Circuit Tools 🧰 
+- [https://algassert.com/quirk](https://algassert.com/quirk)
+
+# Quantum Libraries 📚
+- [https://pennylane.ai/qml/demos/tutorial_tn_circuits/](https://pennylane.ai/qml/demos/tutorial_tn_circuits/)
+
+---
+
 # Bloch Sphere 🌐
 ![image](https://github.com/user-attachments/assets/39b8385d-6861-4183-aaed-562e3e0eeafe)
 
