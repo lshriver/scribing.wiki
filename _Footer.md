@@ -1,5 +1,7 @@
-# Quantum Circuit Tools 🧰 
-- [https://algassert.com/quirk](https://algassert.com/quirk)
+# 🧿Complex Exponential
 
-# Quantum Libraries 📚
-- [https://pennylane.ai/qml/demos/tutorial_tn_circuits/](https://pennylane.ai/qml/demos/tutorial_tn_circuits/)
+$$e^{i\theta}= \cos{\theta} + i\sin{\theta}$$
+
+$$\frac{d}{d\theta}e^{i\theta}=\cos{\theta} + i \sin{\theta}$$
+
+$$\frac{d^2}{d\theta^2}e^{i\theta}=-e^{-i\theta}$$
