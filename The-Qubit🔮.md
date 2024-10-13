@@ -49,7 +49,8 @@ $$X\ket{0}=\ket{1}$$
 $$X\ket{1}=\ket{0}$$
 
 ## Pauli Y gate
-🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $y$-axis
+🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $y$-axis  
+
 📝 This is not a classical gate because of the imaginary weights
 
 $$Y\ket{0}=i\ket{1}$$
