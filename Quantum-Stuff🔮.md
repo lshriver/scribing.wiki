@@ -22,7 +22,8 @@ $$\ket{i}=\frac{1}{\sqrt{2}}\big( \ket{0} + i\ket{1} \big)$$
 
 $$\ket{i}=\frac{1}{\sqrt{2}}\big( \ket{0} - i\ket{1} \big)$$
 
-## Z basis written in terms of the Y basis
+### Z basis written in terms of the Y basis
+
 $$\ket{0}=\frac{1}{\sqrt{2}}\big( \ket{i} + \ket{-i}\big)$$
 
 $$\ket{1}=\frac{-i}{\sqrt{2}}\big( \ket{i} - \ket{-i}\big)$$
