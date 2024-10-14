@@ -1,10 +1,4 @@
-# Quantum Circuit Tools 🧰 
-- [https://algassert.com/quirk](https://algassert.com/quirk)
 
-# Quantum Libraries 📚
-- [https://pennylane.ai/qml/demos/tutorial_tn_circuits/](https://pennylane.ai/qml/demos/tutorial_tn_circuits/)
-
----
 
 # Bloch Sphere 🌐
 ![image](https://github.com/user-attachments/assets/39b8385d-6861-4183-aaed-562e3e0eeafe)
@@ -70,7 +64,6 @@ $$Y\ket{1}=-i \ket{0}$$
 
 🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $z$-axis
 
-
 $$Z\ket{0}=\ket{0}$$
 
 $$Z\ket{1}=-\ket{1}$$
@@ -78,11 +71,22 @@ $$Z\ket{1}=-\ket{1}$$
 ---
 ## Phase gate $S$
 📝 $S^2 = Z$
+
 🌐 Corresponds with a $90^\circ$ counter-clockwise rotation about the $z$-axis
 
 $$S\ket{0}=\ket{0}$$
 
 $$S\ket{1}=i\ket{1}$$
+
+
+## $$T$$ (or, $\frac{\pi}{8}$) Gate
+📝 $T^2 = S$ or the fourth root of the $Z$ gate
+
+🌐 Corresponds with at a $45^\circ$ counter-clockwise rotation about the $z$-axis
+
+$$T\ket{0}=\ket{0}$$
+
+$$T\ket{1}=e^{-i\frac{\pi}{4}}\ket{1}
 
 
 ## Hadamard gate $H$
@@ -91,3 +95,13 @@ $$S\ket{1}=i\ket{1}$$
 $$H\ket{0}=\frac{1}{\sqrt{2}}\big( \ket{0} + \ket{1} \big) = \ket{+}$$
 
 $$H\ket{1}=\frac{1}{\sqrt{2}}\big( \ket{0} - \ket{1} \big) = \ket{-}$$
+
+
+---
+# Online Resources
+Quantum Circuit Tools 🧰 
+- [https://algassert.com/quirk](https://algassert.com/quirk)
+
+Quantum Libraries 🐍📚
+- [https://pennylane.ai/qml/demos/tutorial_tn_circuits/](https://pennylane.ai/qml/demos/tutorial_tn_circuits/)
+
