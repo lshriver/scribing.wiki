@@ -1,5 +1,3 @@
-
-
 # Bloch Sphere 🌐
 ![image](https://github.com/user-attachments/assets/39b8385d-6861-4183-aaed-562e3e0eeafe)
 
@@ -89,16 +87,16 @@ $$T\ket{0}=\ket{0}$$
 $$T\ket{1}=e^{i\frac{\pi}{4}}\ket{1}$$
 
 
-## $$R_Z(\theta}$$ Gate
+## $$R_Z(\theta)$$ Gate
 📝 $R_Z(\theta)$ is a generalized version of the $Z$, $S$, and $T$ gates
 
 
-🌐 Corresponds with a counter-clockwise rotation about the $z$-axis by \theta units of rotation
+🌐 Corresponds with a counter-clockwise rotation about the $z$-axis by $\theta$ units of rotation
 
 
 $$R_Z(\theta)\ket{0}=\ket{0}$$
 
-$$R_Z(\theta)\ket{1}=e^{i\frac{\pi}{4}}\ket{1}$$
+$$R_Z(\theta)\ket{1}=e^{i\theta}\ket{1}$$
 
 
 ## Hadamard gate $H$
