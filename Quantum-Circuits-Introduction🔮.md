@@ -80,3 +80,5 @@ $$Z\ket{1}=-\ket{1}$$
 🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $x+z$-axis
 
 $$H\ket{0}=\frac{1}{\sqrt{2}}\big( \ket{0} + \ket{1} \big) = \ket{+}$$
+
+$$H\ket{1}=\frac{1}{\sqrt{2}}\big( \ket{0} - \ket{1} \big) = \ket{-}
