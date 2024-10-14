@@ -79,14 +79,26 @@ $$S\ket{0}=\ket{0}$$
 $$S\ket{1}=i\ket{1}$$
 
 
-## $$T$$ (or, $\frac{\pi}{8}$) Gate
+## $$T$$ Gate
 📝 $T^2 = S$ or the fourth root of the $Z$ gate
 
 🌐 Corresponds with at a $45^\circ$ counter-clockwise rotation about the $z$-axis
 
 $$T\ket{0}=\ket{0}$$
 
-$$T\ket{1}=e^{-i\frac{\pi}{4}}\ket{1}
+$$T\ket{1}=e^{i\frac{\pi}{4}}\ket{1}$$
+
+
+## $$R_Z(\theta}$$ Gate
+📝 $R_Z(\theta)$ is a generalized version of the $Z$, $S$, and $T$ gates
+
+
+🌐 Corresponds with a counter-clockwise rotation about the $z$-axis by \theta units of rotation
+
+
+$$R_Z(\theta)\ket{0}=\ket{0}$$
+
+$$R_Z(\theta)\ket{1}=e^{i\frac{\pi}{4}}\ket{1}$$
 
 
 ## Hadamard gate $H$
