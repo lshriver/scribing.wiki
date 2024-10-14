@@ -74,3 +74,9 @@ $$Y\ket{1}=-i \ket{0}$$
 $$Z\ket{0}=\ket{0}$$
 
 $$Z\ket{1}=-\ket{1}$$
+
+
+## Hadamard gate
+🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $x+z$-axis
+
+$$H\ket{0}=\frac{1}{\sqrt{2}}\big( \ket{0} + \ket{1} \big) = \ket{+}$$
