@@ -111,6 +111,7 @@ $$H\ket{1}=\frac{1}{\sqrt{2}}\big( \ket{0} - \ket{1} \big) = \ket{-}$$
 # Online Resources
 Quantum Circuit Tools 🧰 
 - [https://algassert.com/quirk](https://algassert.com/quirk)
+- [https://thequantumlaend.de/quantum-circuit-designer/](https://thequantumlaend.de/quantum-circuit-designer/)
 
 Quantum Libraries 🐍📚
 - [https://pennylane.ai/qml/demos/tutorial_tn_circuits/](https://pennylane.ai/qml/demos/tutorial_tn_circuits/)
