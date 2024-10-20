@@ -4,25 +4,24 @@
 ## Z Basis
 
 $$\ket{0}=\begin{bmatrix}1 & 0\end{bmatrix}^T$$ 
-
 $$\ket{1}=\begin{bmatrix}0 & 1\end{bmatrix}^T$$
 
 ## X Basis
 
 $$\ket{+}=\frac{1}{\sqrt{2}}\big( \ket{0} + \ket{1} \big)$$
-
 $$\ket{-}=\frac{1}{\sqrt{2}}\big( \ket{0} - \ket{1} \big)$$
 
 ### Z basis written in terms of the X basis
 
 $$\ket{0}=\frac{1}{\sqrt{2}}\big( \ket{+} + \ket{-} \big)$$
-
 $$\ket{1}=\frac{1}{\sqrt{2}}\big( \ket{+} - \ket{-} \big)$$
+
 ## Y Basis
 
 $$\ket{i}=\frac{1}{\sqrt{2}}\big( \ket{0} + i\ket{1} \big)$$
-
 $$\ket{-i}=\frac{1}{\sqrt{2}}\big( \ket{0} - i\ket{1} \big)$$
+
+✨ Aside: $$e^{i\frac{\pi}{4}}\ket{i}\equiv\ket{i}$$
 
 ### Z basis written in terms of the Y basis
 
