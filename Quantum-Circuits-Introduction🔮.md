@@ -95,7 +95,7 @@ $$H\ket{1}=\frac{1}{\sqrt{2}}\big( \ket{0} - \ket{1} \big) = \ket{-}$$
 ---
 A rotation by an angle $\theta$ about an axis $\hat{n}=n_x\hat{x}+n_y\hat{y}+n_z\hat{z}$ can be written as follows:
 
-$$U=e^{i\gamma}\Bigg[ \cos{\bigg(\frac{\theta}{2}\bigg)}I - i\sin{\bigg( \frac{\theta}{2} \bigg)}(n_xX + n_yY + n_zZ) \Bigg]$$
+$$U=e^{i\gamma}\Bigg[ \cos{\bigg(\frac{\theta}{2}\bigg)}I - i\sin{\bigg( \frac{\theta}{2} \bigg)}\big(n_xX + n_yY + n_zZ\big) \Bigg]$$
 
 ---
 # Online Resources
