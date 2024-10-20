@@ -21,12 +21,9 @@ $$\ket{1}=\frac{1}{\sqrt{2}}\big( \ket{+} - \ket{-} \big)$$
 $$\ket{i}=\frac{1}{\sqrt{2}}\big( \ket{0} + i\ket{1} \big)$$
 $$\ket{-i}=\frac{1}{\sqrt{2}}\big( \ket{0} - i\ket{1} \big)$$
 
-✨ Aside: $$e^{i\frac{\pi}{4}}\ket{i}\equiv\ket{i}$$
-
 ### Z basis written in terms of the Y basis
 
 $$\ket{0}=\frac{1}{\sqrt{2}}\big( \ket{i} + \ket{-i}\big)$$
-
 $$\ket{1}=\frac{-i}{\sqrt{2}}\big( \ket{i} - \ket{-i}\big)$$
 
 # 🔮 One-Qubit Quantum Gates
@@ -38,14 +35,12 @@ $$\ket{1}=\frac{-i}{\sqrt{2}}\big( \ket{i} - \ket{-i}\big)$$
 ## Identity Gate
 
 $$I\ket{0}=\ket{0}$$
-
 $$I\ket{1}=\ket{1}$$
 
 ## Pauli X Gate (or, the NOT Gate)
 🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $x$-axis
 
 $$X\ket{0}=\ket{1}$$
-
 $$X\ket{1}=\ket{0}$$
 
 ## Pauli Y gate
@@ -54,7 +49,6 @@ $$X\ket{1}=\ket{0}$$
 📝 This is not a classical gate because of the imaginary weights
 
 $$Y\ket{0}=i\ket{1}$$
-
 $$Y\ket{1}=-i \ket{0}$$
 
 ## Pauli Z gate 
@@ -62,7 +56,6 @@ $$Y\ket{1}=-i \ket{0}$$
 🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $z$-axis
 
 $$Z\ket{0}=\ket{0}$$
-
 $$Z\ket{1}=-\ket{1}$$
 
 ---
@@ -72,7 +65,6 @@ $$Z\ket{1}=-\ket{1}$$
 🌐 Corresponds with a $90^\circ$ counter-clockwise rotation about the $z$-axis
 
 $$S\ket{0}=\ket{0}$$
-
 $$S\ket{1}=i\ket{1}$$
 
 
@@ -82,29 +74,23 @@ $$S\ket{1}=i\ket{1}$$
 🌐 Corresponds with at a $45^\circ$ counter-clockwise rotation about the $z$-axis
 
 $$T\ket{0}=\ket{0}$$
-
 $$T\ket{1}=e^{i\frac{\pi}{4}}\ket{1}$$
 
 
 ## $$R_Z(\theta)$$ Gate
 📝 $R_Z(\theta)$ is a generalized version of the $Z$, $S$, and $T$ gates
 
-
 🌐 Corresponds with a counter-clockwise rotation about the $z$-axis by $\theta$ units of rotation
 
-
 $$R_Z(\theta)\ket{0}=\ket{0}$$
-
 $$R_Z(\theta)\ket{1}=e^{i\theta}\ket{1}$$
 
 
 ## Hadamard gate $H$
-🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $x+z$-axis
+🌐 Corresponds with a $180^\circ$ counter-clockwise rotation about the $x,z$-axis
 
 $$H\ket{0}=\frac{1}{\sqrt{2}}\big( \ket{0} + \ket{1} \big) = \ket{+}$$
-
 $$H\ket{1}=\frac{1}{\sqrt{2}}\big( \ket{0} - \ket{1} \big) = \ket{-}$$
-
 
 ---
 # Online Resources
