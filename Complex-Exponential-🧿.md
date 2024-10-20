@@ -14,6 +14,10 @@ $$e^{i\frac{\pi}{4}}=\frac{\sqrt{2}+i\sqrt{2}}{2}$$
 
 $$z^n=r^n\big( \cos{\theta} + i\sin{\theta} \big) = r^n\big(\cos{(n\theta)}+i\sin{(n\theta)} \big)$$
 
+Finding the $n^\text{th}$ root of a complex number
+
+$$\sqrt[n]{z}=\sqrt[n]{r} \Bigg[ \cos{\bigg(\frac{\theta + 2\pi k}{n} \bigg)} + i\sin{\bigg(\frac{\theta+2\pi k}{n} \bigg)} \Bigg]$$
+
 ----
 # 🔹 Example
 
