@@ -99,6 +99,9 @@ $$U=e^{i\gamma}\Bigg[ \cos{\bigg(\frac{\theta}{2}\bigg)}I - i\sin{\bigg( \frac{\
 
 ---
 # Online Resources
+Bloch Sphere Visualization 🌐
+- [https://bloch.kherb.io/](https://bloch.kherb.io/)
+
 Quantum Circuit Tools 🧰 
 - [https://algassert.com/quirk](https://algassert.com/quirk)
 - [https://thequantumlaend.de/quantum-circuit-designer/](https://thequantumlaend.de/quantum-circuit-designer/)
