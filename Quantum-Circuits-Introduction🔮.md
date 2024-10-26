@@ -109,3 +109,4 @@ Quantum Circuit Tools 🧰
 Quantum Libraries 🐍📚
 - [https://pennylane.ai/qml/demos/tutorial_tn_circuits/](https://pennylane.ai/qml/demos/tutorial_tn_circuits/)
 
+<img width="800" alt="Screenshot 2024-10-26 at 3 35 09 PM" src="https://github.com/user-attachments/assets/c5d4d372-13ac-4f75-bd15-38e26a3c8dd7">
