@@ -93,7 +93,9 @@ $$H\ket{0}=\frac{1}{\sqrt{2}}\big( \ket{0} + \ket{1} \big) = \ket{+}$$
 $$H\ket{1}=\frac{1}{\sqrt{2}}\big( \ket{0} - \ket{1} \big) = \ket{-}$$
 
 ---
-<img width="800" alt="Screenshot 2024-10-26 at 3 35 09 PM" src="https://github.com/user-attachments/assets/c5d4d372-13ac-4f75-bd15-38e26a3c8dd7">
+
+![one-qubit quantum gates](https://github.com/user-attachments/assets/008aeb30-0fae-4d12-bc59-c6832a1edc82)
+
 
 ---
 
