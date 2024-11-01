@@ -13,3 +13,10 @@ $$\ket{\psi}\bra{\phi}=\begin{bmatrix}\alpha \& \beta \end{bmatrix}^T\begin{bmat
 - The outer product of $\ket{\phi}$ and $\ket{\psi}$ is the conjugate transpose of the outer product of $\ket{\psi}$ and $\ket{\phi}$is given by...
 
 $$\ket{\phi}\bra{\psi}=\ket{\psi}\bra{\phi}^\dagger$$
+
+
+## Completeness Relation
+
+A complete orthonormal basis $ \{ \ket{a}, \ket[b} \} $ satisfies the completeness relation:
+
+$$\ket{a}\bra{a} + \ket{b}\bra{b} = I$$
