@@ -104,6 +104,11 @@ A rotation by an angle $\theta$ about an axis $\hat{n}=n_x\hat{x}+n_y\hat{y}+n_z
 $$U=e^{i\gamma}\Bigg[ \cos{\bigg(\frac{\theta}{2}\bigg)}I - i\sin{\bigg( \frac{\theta}{2} \bigg)}\big(n_xX + n_yY + n_zZ\big) \Bigg]$$
 
 ---
+
+- Quantum gates are unitary matrices, and unitary matrices are quantum gates
+- A quantum gate $U$ is always reversible, and its inverse is $U^\dagger$
+
+---
 # Online Resources
 Bloch Sphere Visualization 🌐
 - [https://bloch.kherb.io/](https://bloch.kherb.io/)
