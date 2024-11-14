@@ -49,3 +49,6 @@ Recall: We can parameterize a general state on the Bloch sphere as...
 $$\cos{\frac{\theta}{2}}\ket{0} + e^{i\phi}\sin{\frac{\theta}{2}}\ket{1}$$
 
 For an $n>1$ qubit system, there are too many parameters to represent in 3D. Thus, there is no Bloch sphere representation for a general multi-qubit state.
+
+# $CNOT$ Gates
+$$CNOT_{01} = (H\otimes H)CNOT(H \otimes H)$$
