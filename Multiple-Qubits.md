@@ -50,8 +50,17 @@ $$\cos{\frac{\theta}{2}}\ket{0} + e^{i\phi}\sin{\frac{\theta}{2}}\ket{1}$$
 
 For an $n>1$ qubit system, there are too many parameters to represent in 3D. Thus, there is no Bloch sphere representation for a general multi-qubit state.
 
-# $CNOT$ Gates
-$$CNOT_{01} = (H\otimes H)CNOT(H \otimes H)$$
+# $\text{CNOT}$ Gates
+$$\text{CNOT}_{01} = (H\otimes H)\text{CNOT}(H \otimes H)$$
+
+## Bell States
+$$\begin{align*} \text{CNOT}\ket{+}\ket{0} &= \text{CNOT}\frac{1}{\sqrt{2}}(\ket{00} + \ket{10}) &= \frac{1}{\sqrt{2}} (\ket{00} + \ket{11}) & = \ket{\Phi^+} \end{align*}$$
+
+$$\begin{align*} \text{CNOT}\ket{-}\ket{0} &= \text{CNOT}\frac{1}{\sqrt{2}}(\ket{00} - \ket{10}) &= \frac{1}{\sqrt{2}} (\ket{00} - \ket{11}) & = \ket{\Phi^-} \end{align*}$$  
+
+$$\begin{align*}\text{CNOT}\ket{+}\ket{1} &= \text{CNOT}\frac{1}{\sqrt{2}}(\ket{01} + \ket{11}) &= \frac{1}{\sqrt{2}} (\ket{01} + \ket{10}) & = \ket{\Psi^+}\end{align*}$$
+
+$$\begin{align*}\text{CNOT}\ket{-}\ket{1} &= \text{CNOT}\frac{1}{\sqrt{2}}(\ket{01} - \ket{11}) &= \frac{1}{\sqrt{2}} (\ket{01} - \ket{10}) & = \ket{\Psi^-}\end{align*}$$
 
 # Kronecker Product Stuff
 $$(A\otimes A)(A\otimes A) = I\otimes I$$
