@@ -3,7 +3,8 @@
 $$y(x)=k_1y_1(x)+k_2y_2(x)+\cdots+k_ny_n(x)$$
 
 - E.g., suppose $n=2$ and our linear ODE is homogenous. Then there exists two linearly independent solutions $y_1(x)$ and $y_2(x)$, such that the general solution to the ODE is written as...
-  $$y(x)=k_`y_1(x)+k_2y_2(x)$$
+ 
+ $$y(x)=k_`y_1(x)+k_2y_2(x)$$
 
 ---
 
