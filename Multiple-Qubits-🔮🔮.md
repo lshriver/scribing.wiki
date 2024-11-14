@@ -54,6 +54,9 @@ For an $n>1$ qubit system, there are too many parameters to represent in 3D. Thu
 ## Some Identities
 $$\text{CNOT}_{01} = (H\otimes H)\text{CNOT}(H \otimes H)$$
 
+$$\text{CNOT} = (H\otimes H)\text{CNOT}_{01}(H \otimes H)$$
+
+
 $$\text{CNOT}\ket{+}\ket{+}=\ket{+}\ket{+}$$
 $$\text{CNOT}\ket{+}\ket{-}=\ket{-}\ket{-}$$
 $$\text{CNOT}\ket{-}\ket{+}=\ket{-}\ket{+}$$
