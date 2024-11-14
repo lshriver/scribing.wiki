@@ -52,3 +52,6 @@ For an $n>1$ qubit system, there are too many parameters to represent in 3D. Thu
 
 # $CNOT$ Gates
 $$CNOT_{01} = (H\otimes H)CNOT(H \otimes H)$$
+
+# Kronecker Product Stuff
+(A\otimes A)(A\otimes A) = I\otimes I
