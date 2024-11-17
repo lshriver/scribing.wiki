@@ -18,4 +18,11 @@ $$\frac{d\rho}{dt} + \vec\nabla\cdot(\rho\vec{F})=0$$
 $$\iint_{S}{(\vec\nabla\times\vec{F})\cdot d\vec{A}} = \int_{\partial S}{\vec{F}\cdot d\vec{s}}$$
 
 ## Green's Theorem
-$$\iint_{S}{\underbrace{\bigg( \frac{\partial F_2}{\partial x} - \frac{\partial F_1}{\partial y} \bigg)}_{\vec\nabla\times\vec{F} \ \text{(2D Cross Product)}} dxdy } = \int_{\partial S}{F_1dx+F_2dy}$$
+$$\iint_{S}{\bigg( \frac{\partial F_2}{\partial x} - \frac{\partial F_1}{\partial y} \bigg) dxdy } = \int_{\partial S}{F_1dx+F_2dy}$$
+
+Green's Theorem is essentially a 2D version of Stokes' Theorem
+- Left Hand Side:
+   -  $\frac{\partial F_2}{\partial x} - \frac{\partial F_1}{\partial y} = \ \text{2D Cross Product}$
+   -  $dxdy=dA$
+- Right Hand Side
+   - $F_1dx + F_2dy = \vec{F}\cdot d\vec{s}$
