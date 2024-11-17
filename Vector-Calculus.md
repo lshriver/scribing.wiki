@@ -26,3 +26,10 @@ Green's Theorem is essentially a 2D version of Stokes' Theorem
    -  $dxdy=dA$
 - Right Hand Side
    - $F_1dx + F_2dy = \vec{F}\cdot d\vec{s}$
+
+# Conservative Vector Fields
+A vector field $\vec{F}$ is a **gradient flow** if $\vec{F}=\vec\nabla f$. 
+- If $\vec{F}=\vec\nabla f$, then $\vec\nabla \times \vec{F}=0$
+
+Moreover, a $\vec{F}=\vec\nabla f$ is a **potential flow** if...
+- $\vec\nabla\times \vec{F}=0$ (irrotational) AND $\vec\nabla\cdot\vec{F}=0$ (incompressible) 
