@@ -6,6 +6,8 @@ $$\vec{\nabla}\cdot \Big(\vec\nabla \times \vec{F}\Big) = 0$$
 # Gauss' Divergence Theorem
 $$\iint_{S}{\vec{F}\cdot\vec{n}dS} = \iiint_{V}{\vec\nabla\cdot\vec{F}dV}$$
 
+📝 The LHS of the equal sign is defined as the "flow through $S$"
+
 ## Conservation of Mass
 $$\iiint_{V}{\Bigg( \frac{d\rho}{dt} + \vec\nabla\cdot(\rho\vec{F})\Bigg)dV}=0$$
 
