@@ -33,3 +33,13 @@ A vector field $\vec{F}$ is a **gradient flow** if $\vec{F}=\vec\nabla f$.
 
 Moreover, a $\vec{F}=\vec\nabla f$ is a **potential flow** if...
 - $\vec\nabla\times \vec{F}=0$ (irrotational) AND $\vec\nabla\cdot\vec{F}=0$ (incompressible) 
+
+## Helmholtz Decomposition
+A generic vector field $\vec{F}$ can be broken up into the sum of a irrotational vector field (i.e., zero curl) and an incompressible vector field (i.e., zero divergence)
+
+$$\vec{F} = -\vec\nabla\phi + \vec\nabla \times \vec{A}$$
+
+- $-\vec\nabla\phi$ is the gradient field
+- $\vec\nabla\times\vec{A}$ is the solenoidal field
+
+Called the **Hodge Decomposition** in higher dimensions
