@@ -1,7 +1,7 @@
 # Probability Mass Functions
 ## Binomial Distribution
 
-$X\sim\text{Binomial}(n,p)$ represents the number of 'successes' in $n$ Bernoulli trials. It has the following probability mass function:
+$X\sim\text{Binomial}(n,p)$ represents the number of 'successes' in $n$ independent Bernoulli trials. It has the following probability mass function:
 
 $$\mathbb{P}(X=k)=\binom{n}{k}p^k(1-p)^{n-k}$$
 
@@ -18,6 +18,11 @@ $$\mathbb{P}(X=k)=\frac{\lambda^k}{k!}e^{-\lambda}$$
 - The Poisson distribution approximates the binomial distribution for sufficiently small $p$.
   - Here, $\lambda = np$
 
+## Geometric Distribution
+
+$X\sim\text{Geometric}(p)$ gives the probability that the first 'success' in a sequence of independent Bernoulli trials happens on the $n$th trial. It has the following probability mass function:
+
+$$ \mathbb{P}(X=n) = (1-p)^{n-1}p$$
 
 # Probability Density Functions
 ## Gaussian Distribution
