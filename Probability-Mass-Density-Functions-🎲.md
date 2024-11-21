@@ -1,5 +1,5 @@
 # Probability Mass Functions
-## Binomial Distribution
+## Binomial Distribution 🪙
 
 $X\sim\text{Binomial}(n,p)$ represents the number of 'successes' in $n$ independent Bernoulli trials. It has the following probability mass function:
 
@@ -9,7 +9,7 @@ $$\mathbb{P}(X=k)=\binom{n}{k}p^k(1-p)^{n-k}$$
 - The binomial distribution can be approximated by the Gaussian distribution for $n\gtrapprox 30$ and sufficiently large $p$.
 - The binomial distribution can be approximated by the Poisson distribution for sufficiently small $p$.
 
-## Poisson Distribution
+## Poisson Distribution 🔮
 $X\sim\text{Poisson}(\lambda)$ represents the number of 'rare events' that occur over some interval. It has the following probability mass function:
 
 $$\mathbb{P}(X=k)=\frac{\lambda^k}{k!}e^{-\lambda}$$
@@ -35,7 +35,7 @@ $$f_X(x)=\frac{1}{\sqrt{2\pi}\sigma}e^{-\frac{(x-\mu)^2}{2\sigma^2}}$$
 - The Gaussian distribution approximates the binomial distribution for $n \gtrapprox 30$ and sufficiently large $p$.
   - Here, $\mu \approx np$ and $\sigma^2 \approx np(1-p)$
 
-## Exponential Distribution
+## Exponential Distribution 💡
 $T\sim\text{Exponential}(\lambda)$ gives probability that a Poisson event occurs at time $t$. It has the following probability density function:
 
 $$f_T(t)=\begin{cases}
