@@ -34,3 +34,11 @@ $$f_X(x)=\frac{1}{\sqrt{2\pi}\sigma}e^{-\frac{(x-\mu)^2}{2\sigma^2}}$$
 📝 Notes:
 - The Gaussian distribution approximates the binomial distribution for $n \gtrapprox 30$ and sufficiently large $p$.
   - Here, $\mu \approx np$ and $\sigma^2 \approx np(1-p)$
+
+## Exponential Distribution
+$T\sim\text{Exponential}(\lambda)$ gives probability that a Poisson event occurs at time $t$. It has the following probability density function:
+
+$$f_T(t)=\begin{cases}
+  \lambda e^{-\lambda t} & t\geq 0 \\
+  0 & t<0 \\
+\end{cases}$$
