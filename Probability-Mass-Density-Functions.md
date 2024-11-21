@@ -1,0 +1,31 @@
+# Probability Mass Functions
+## Binomial Distribution
+
+$X\sim\text{Binomial}(n,p)$ represents the number of 'successes' in $n$ Bernoulli trials. It has the following probability mass function:
+
+$$\mathbb{P}(X=k)=\binom{n}{k}p^k(1-p)^{n-k}$$
+
+📝 Notes:
+- The binomial distribution can be approximated by the Gaussian distribution for $n\gtrapprox 30$ and sufficiently large $p$.
+- The binomial distribution can be approximated by the Poisson distribution for sufficiently small $p$.
+
+## Poisson Distribution
+$X\sim\text{Poisson}(\lambda)$ represents the number of 'rare events' that occur over some interval. It has the following probability mass function:
+
+$$\mathbb{P}(X=k)=\frac{\lambda^k}{k!}e^{-\lambda}$$
+
+📝 Notes:
+- The Poisson distribution approximates the binomial distribution for sufficiently small $p$.
+  - Here, $\lambda = np$
+
+
+# Probability Density Functions
+## Gaussian Distribution
+
+The probability distribution for $X\sim\mathcal{N}(\mu,\sigma^2)$:
+
+$$f_X(x)=\frac{1}{\sqrt{2\pi}\sigma}e^{-\frac{(x-\mu)^2}{2\sigma^2}}$$
+
+📝 Notes:
+- The Gaussian distribution approximates the binomial distribution for $n \gtrapprox 30$ and sufficiently large $p$.
+  - Here, $\mu \approx np$ and $\sigma^2 \approx np(1-p)$
