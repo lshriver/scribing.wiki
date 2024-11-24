@@ -43,7 +43,7 @@ $$f_X(x)=\frac{1}{\sqrt{2\pi}\sigma}e^{-\frac{(x-\mu)^2}{2\sigma^2}}$$
   - Here, $\mu \approx np$ and $\sigma^2 \approx np(1-p)$
 
 ## Exponential Distribution 💡
-$T\sim\text{Exponential}(\lambda)$ gives the probability that a Poisson event occurs at time $t$. It has the following probability density function:
+$T\sim\text{Exponential}(\lambda)$ gives the probability that the wait time between two consecutive events in a Poisson process is $T=t$. It has the following probability density function:
 
 $$f_T(t)=\begin{cases}
   \lambda e^{-\lambda t} & t\geq 0 \\
