@@ -42,3 +42,11 @@ $$f_T(t)=\begin{cases}
   \lambda e^{-\lambda t} & t\geq 0 \\
   0 & t<0 \\
 \end{cases}$$
+
+### Memoryless Property
+
+$$\mathbb{P}(T>t+s|T>s)=\mathbb{P}(T>s)$$
+
+### Hazard Rate
+
+$$\mathbb{P} (t < T \leq t+dt) = \lambda \mathbb{P}(T>t)dt$$
