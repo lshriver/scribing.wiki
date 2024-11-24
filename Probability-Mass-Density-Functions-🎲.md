@@ -61,4 +61,6 @@ $$\mathbb{P}(T>t+s|T>s)=\mathbb{P}(T>s)$$
 $$\mathbb{P} (t \leq T \leq t+dt) = 1-e^{-\lambda dt} \approx \lambda dt $$
 
 ## Gamma Distribution
-$T\sim\text{Gamma}(r,\lambda)$ gives the probability the $r$ th event in a Poisson process occurs at time $t$.
+$T_r\sim\text{Gamma}(r,\lambda)$ gives the probability the $r$ th event in a Poisson process occurs at time $t$. It has the following probability density function:
+
+$$f_{T_r}(t)=e^{-\lambda t}\frac{\lambda^r t^{r-1}}{(r-1)!}$$
