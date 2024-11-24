@@ -17,12 +17,13 @@ $$\mathbb{P}(X=k)=\frac{\lambda^k}{k!}e^{-\lambda}$$
 📝 Notes:
 - The Poisson distribution approximates the binomial distribution for sufficiently small $p$.
   - Here, $\lambda = np$
-- A sequence of events that occur according to the Poisson distribution are called **Poisson processes**
+- The Poisson distribution is intimately related to the exponential distribution.
+- A sequence of events that occur according to the Poisson distribution are called **Poisson processes**.
 - A Poisson process written as the probability of an $k$ events occurring over some time interval $t$ has the following distribution:
 
 $$\mathbb{P}(X=k \text{ events in time } t) = \frac{\lambda^k}{k!}e^{-\lambda t}$$
 
-  where $\lambda=$ the expected number of events per unit time
+  where $\lambda=$ the expected number of events per unit time.
 
 ## Geometric Distribution
 
@@ -48,6 +49,8 @@ $$f_T(t)=\begin{cases}
   \lambda e^{-\lambda t} & t\geq 0 \\
   0 & t<0 \\
 \end{cases}$$
+
+📝 Note: The exponential distribution is intimately related to the Poisson distribution.
 
 ### Memoryless Property
 
