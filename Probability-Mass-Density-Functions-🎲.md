@@ -49,4 +49,4 @@ $$\mathbb{P}(T>t+s|T>s)=\mathbb{P}(T>s)$$
 
 ### Hazard Rate
 
-$$\mathbb{P} (t <\leq T \leq t+dt) = \lambda dt$$
+$$\mathbb{P} (t <\leq T \leq t+dt) = 1-e^{-\lambda dt} \approx \lambda dt $$
