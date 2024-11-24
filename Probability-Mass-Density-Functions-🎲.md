@@ -50,7 +50,9 @@ $$f_T(t)=\begin{cases}
   0 & t<0 \\
 \end{cases}$$
 
-📝 Note: The exponential distribution is intimately related to the Poisson distribution.
+📝 Notes: 
+- The exponential distribution is intimately related to the Poisson distribution.
+- The exponential distribution is a special case of the gamma distribution (probability of wait time for $r=1$ st event).
 
 ### Memoryless Property
 
@@ -64,3 +66,6 @@ $$\mathbb{P} (t \leq T \leq t+dt) = 1-e^{-\lambda dt} \approx \lambda dt $$
 $T_r\sim\text{Gamma}(r,\lambda)$ gives the probability the $r$ th event in a Poisson process occurs at time $t$. It has the following probability density function:
 
 $$f_{T_r}(t)=e^{-\lambda t}\frac{\lambda^r t^{r-1}}{(r-1)!}$$
+
+📝 Notes: 
+- The gamma distribution is a generalization of the exponential distribution.
