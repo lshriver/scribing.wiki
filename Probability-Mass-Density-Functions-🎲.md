@@ -43,7 +43,7 @@ $$f_X(x)=\frac{1}{\sqrt{2\pi}\sigma}e^{-\frac{(x-\mu)^2}{2\sigma^2}}$$
   - Here, $\mu \approx np$ and $\sigma^2 \approx np(1-p)$
 
 ## Exponential Distribution 💡
-$T\sim\text{Exponential}(\lambda)$ gives probability that a Poisson event occurs at time $t$. It has the following probability density function:
+$T\sim\text{Exponential}(\lambda)$ gives the probability that a Poisson event occurs at time $t$. It has the following probability density function:
 
 $$f_T(t)=\begin{cases}
   \lambda e^{-\lambda t} & t\geq 0 \\
@@ -59,3 +59,6 @@ $$\mathbb{P}(T>t+s|T>s)=\mathbb{P}(T>s)$$
 ### Hazard Rate
 
 $$\mathbb{P} (t <\leq T \leq t+dt) = 1-e^{-\lambda dt} \approx \lambda dt $$
+
+## Gamma Distribution
+$T\sim\text{Gamma}(r,lambda)$ gives the probability the $r$th event in a Poisson process occurs at time $t$.
